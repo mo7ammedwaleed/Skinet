@@ -8,8 +8,6 @@ C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Sk
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\API.runtimeconfig.dev.json
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\API.dll
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\API.pdb
-C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
-C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\Microsoft.OpenApi.dll
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\Core.dll
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\Infrastructure.dll
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\bin\Debug\net10.0\Infrastructure.pdb
@@ -25,7 +23,6 @@ C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Sk
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.AssemblyInfoInputs.cache
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.AssemblyInfo.cs
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.csproj.CoreCompileInputs.cache
-C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
@@ -48,3 +45,4 @@ C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Sk
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.pdb
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.genruntimeconfig.cache
 C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\ref\API.dll
+C:\Users\Mohammed Waleed\Desktop\Work & Programming\Projects\Angular-Projects\Skinet\API\obj\Debug\net10.0\API.sourcelink.json
