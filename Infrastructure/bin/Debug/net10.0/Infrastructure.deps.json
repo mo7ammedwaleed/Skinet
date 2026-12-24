@@ -9,6 +9,7 @@
       "Infrastructure/1.0.0": {
         "dependencies": {
           "Core": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "10.0.16",
           "Microsoft.EntityFrameworkCore.SqlServer": "10.0.16"
         },
         "runtime": {
